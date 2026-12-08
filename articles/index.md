@@ -14,5 +14,7 @@
   Started](https://mindthegap-erc.github.io/admtools/articles/admtools.md):
 - [Depth-depth curves and
   correlation](https://mindthegap-erc.github.io/admtools/articles/correlation.md):
+- [Dissimilarity measures for age-depth
+  models](https://mindthegap-erc.github.io/admtools/articles/dissimilarity_measures.md):
 - [Integration with the FossilSim and paleotree
   packages](https://mindthegap-erc.github.io/admtools/articles/FossilSim_integration.md):

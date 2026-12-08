@@ -43,5 +43,8 @@ numeric vector. Times of deposition of the provided heights in h
 
 If a stratigraphic position coincides with a hiatus, should the start
 time or the end time of the hiatus be returned? Using "destroy" returns
-NA If the adm starts/ends with a hiatus, should the time returned be
-consistent with *hiat_mode*, or should it be NA?
+NA. `hiat_mode = "start"` is consistent with `mode = "lcrl"` in
+[`get_height()`](https://mindthegap-erc.github.io/admtools/reference/get_height.md),
+and `hiat_mode = "end"` with `mode = "rcll"`. If the adm starts/ends
+with a hiatus, should the time returned be consistent with *hiat_mode*,
+or should it be NA?

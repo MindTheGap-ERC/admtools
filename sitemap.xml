@@ -9,6 +9,7 @@
 <url><loc>https://mindthegap-erc.github.io/admtools/articles/admtools.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/articles/admtools_doc.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/articles/correlation.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/articles/dissimilarity_measures.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/articles/index.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/authors.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/index.html</loc></url>
@@ -22,6 +23,9 @@
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/anchor.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/condensation.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/condensation_fun.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/diss_KL.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/diss_age_offset.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/diss_dating_error.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/flip_ddc.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/flux_const.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/flux_linear.html</loc></url>
@@ -67,6 +71,12 @@
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/plot_erosive_intervals.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/plot_sed_rate_l.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/plot_sed_rate_t.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/print.diss_KL.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/print.diss_age_offset.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/print.diss_dating_error.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/print.summary.diss_KL.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/print.summary.diss_age_offset.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/print.summary.diss_dating_error.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/quantile_adm.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/rev_dir.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/sac_to_adm.html</loc></url>
@@ -93,6 +103,9 @@
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/strat_to_time.taxonomy.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/summary.adm.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/summary.ddc.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/summary.diss_KL.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/summary.diss_age_offset.html</loc></url>
+<url><loc>https://mindthegap-erc.github.io/admtools/reference/summary.diss_dating_error.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/summary.multiadm.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/summary.sac.html</loc></url>
 <url><loc>https://mindthegap-erc.github.io/admtools/reference/time_to_strat.fossils.html</loc></url>

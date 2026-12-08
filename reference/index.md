@@ -26,6 +26,16 @@
 - [`condensation_fun()`](https://mindthegap-erc.github.io/admtools/reference/condensation_fun.md)
   : condensation function
 
+- [`diss_KL()`](https://mindthegap-erc.github.io/admtools/reference/diss_KL.md)
+  : KL divergence between the distributions of time of two age-depth
+  models
+
+- [`diss_age_offset()`](https://mindthegap-erc.github.io/admtools/reference/diss_age_offset.md)
+  : age offset between two age-depth models
+
+- [`diss_dating_error()`](https://mindthegap-erc.github.io/admtools/reference/diss_dating_error.md)
+  : dating error between two age-depth models
+
 - [`flip_ddc()`](https://mindthegap-erc.github.io/admtools/reference/flip_ddc.md)
   : reverse direction of depth-depth curve
 
@@ -159,6 +169,24 @@
 - [`plot_sed_rate_t()`](https://mindthegap-erc.github.io/admtools/reference/plot_sed_rate_t.md)
   : plot sedimentation rate in time
 
+- [`print(`*`<diss_KL>`*`)`](https://mindthegap-erc.github.io/admtools/reference/print.diss_KL.md)
+  : print KL divergence
+
+- [`print(`*`<diss_age_offset>`*`)`](https://mindthegap-erc.github.io/admtools/reference/print.diss_age_offset.md)
+  : print age offset
+
+- [`print(`*`<diss_dating_error>`*`)`](https://mindthegap-erc.github.io/admtools/reference/print.diss_dating_error.md)
+  : print dating error
+
+- [`print(`*`<summary.diss_KL>`*`)`](https://mindthegap-erc.github.io/admtools/reference/print.summary.diss_KL.md)
+  : print summary of KL divergence
+
+- [`print(`*`<summary.diss_age_offset>`*`)`](https://mindthegap-erc.github.io/admtools/reference/print.summary.diss_age_offset.md)
+  : print summary of age offset
+
+- [`print(`*`<summary.diss_dating_error>`*`)`](https://mindthegap-erc.github.io/admtools/reference/print.summary.diss_dating_error.md)
+  : print summary of dating error
+
 - [`quantile_adm()`](https://mindthegap-erc.github.io/admtools/reference/quantile_adm.md)
   : get quantile ADM
 
@@ -239,6 +267,15 @@
 
 - [`summary(`*`<ddc>`*`)`](https://mindthegap-erc.github.io/admtools/reference/summary.ddc.md)
   : summary of depth-depth curve
+
+- [`summary(`*`<diss_KL>`*`)`](https://mindthegap-erc.github.io/admtools/reference/summary.diss_KL.md)
+  : summary of KL divergence
+
+- [`summary(`*`<diss_age_offset>`*`)`](https://mindthegap-erc.github.io/admtools/reference/summary.diss_age_offset.md)
+  : summary of age offset
+
+- [`summary(`*`<diss_dating_error>`*`)`](https://mindthegap-erc.github.io/admtools/reference/summary.diss_dating_error.md)
+  : summary of dating error
 
 - [`summary(`*`<multiadm>`*`)`](https://mindthegap-erc.github.io/admtools/reference/summary.multiadm.md)
   : summary of age-depth model
